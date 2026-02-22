@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+.env
+
+# Temp files
+temp/*
+!temp/.gitkeep
+
+# Output clips
+clips/*
+!clips/.gitkeep
+
+# Test output
+tests/output/*
+!tests/output/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uv
+.python-version
+
+# Agent
+agents/

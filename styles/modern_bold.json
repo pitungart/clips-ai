@@ -1,0 +1,19 @@
+{
+  "name": "Modern Bold",
+  "font_family": "/System/Library/Fonts/HelveticaNeue.ttc",
+  "font_size": 110,
+  "font_bold": true,
+  "text_color": [255, 255, 255],
+  "highlight_color": [255, 215, 0],
+  "outline_color": [0, 0, 0],
+  "outline_width": 2,
+  "shadow_color": [0, 0, 0, 200],
+  "shadow_offset": [8, 8],
+  "position": "center",
+  "margin_bottom": 500,
+  "margin_top": 100,
+  "background": null,
+  "background_padding": 0,
+  "max_words_display": 2,
+  "line_spacing": 30
+}
